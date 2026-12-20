@@ -1,0 +1,8 @@
+.codex/
+hooks.json
+*.log
+*.exe
+.env*
+__pycache__/
+.venv/
+.tools/
